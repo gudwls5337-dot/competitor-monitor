@@ -1,0 +1,173 @@
+2026-11-30T04:52:53.956Z [INFO] 수집 시작 (model=claude-haiku-4-5, lookback=8일)
+2026-11-30T04:52:53.960Z [INFO] 감시 기업 59곳
+2026-11-30T04:52:53.964Z [WARN] 네이버 API 키 없음 — 네이버 수집 생략 (Google News만 사용)
+2026-11-30T04:52:54.389Z [INFO] google [bostik] "보스틱 접착제" (ko) → 8건
+2026-11-30T04:52:55.003Z [INFO] google [bostik] "Bostik adhesive" (en) → 37건
+2026-11-30T04:52:55.529Z [INFO] google [bostik] "Bostik hot melt" (en) → 10건
+2026-11-30T04:52:56.053Z [INFO] google [henkel] "헨켈 접착제" (ko) → 45건
+2026-11-30T04:52:56.800Z [INFO] google [henkel] "Henkel Adhesive Technologies" (en) → 100건
+2026-11-30T04:52:57.391Z [INFO] google [henkel] "Henkel Technomelt" (en) → 28건
+2026-11-30T04:52:57.899Z [INFO] google [hbfuller] "에이치비풀러" (ko) → 8건
+2026-11-30T04:52:58.461Z [INFO] google [hbfuller] "H.B. Fuller adhesive" (en) → 42건
+2026-11-30T04:52:58.949Z [INFO] google [jowat] "요바트 접착제" (ko) → 0건
+2026-11-30T04:52:59.477Z [INFO] google [jowat] "Jowat adhesive" (en) → 17건
+2026-11-30T04:52:59.979Z [INFO] google [sika] "시카 접착제" (ko) → 10건
+2026-11-30T04:53:00.711Z [INFO] google [sika] "Sika adhesive" (en) → 65건
+2026-11-30T04:53:01.313Z [INFO] google [3m] "3M 접착제" (ko) → 53건
+2026-11-30T04:53:01.879Z [INFO] google [3m] "3M industrial adhesive" (en) → 21건
+2026-11-30T04:53:02.523Z [INFO] google [arkema] "아르케마" (ko) → 51건
+2026-11-30T04:53:03.071Z [INFO] google [arkema] "Arkema adhesive" (en) → 33건
+2026-11-30T04:53:03.564Z [INFO] google [okong] "오공 접착제" (ko) → 9건
+2026-11-30T04:53:04.083Z [INFO] google [okong] "오공본드" (ko) → 9건
+2026-11-30T04:53:04.616Z [INFO] google [daehung] "대흥화학 접착제" (ko) → 1건
+2026-11-30T04:53:05.191Z [INFO] google [texyear] "Tex Year hot melt" (en) → 10건
+2026-11-30T04:53:05.708Z [INFO] google [texyear] "德謙 熱熔膠" (tw) → 0건
+2026-11-30T04:53:06.219Z [INFO] google [moresco] "Moresco hot melt" (en) → 4건
+2026-11-30T04:53:06.721Z [INFO] google [moresco] "モレスコ ホットメルト" (ja) → 11건
+2026-11-30T04:53:07.239Z [INFO] google [beardow] "Beardow Adams adhesive" (en) → 11건
+2026-11-30T04:53:07.797Z [INFO] google [evonik] "에보닉" (ko) → 47건
+2026-11-30T04:53:08.289Z [INFO] google [evonik] "Evonik polyamide" (en) → 11건
+2026-11-30T04:53:08.941Z [INFO] google [dow] "Dow adhesive" (en) → 54건
+2026-11-30T04:53:09.536Z [INFO] google [eastman] "Eastman adhesive resin" (en) → 25건
+2026-11-30T04:53:10.059Z [INFO] google [kraton] "Kraton polymer adhesive" (en) → 10건
+2026-11-30T04:53:10.583Z [INFO] google [dic] "DIC Corporation adhesive" (en) → 10건
+2026-11-30T04:53:11.250Z [INFO] google [dic] "DIC 接着剤" (ja) → 47건
+2026-11-30T04:53:11.775Z [INFO] google [toyobo] "Toyobo polyamide" (en) → 1건
+2026-11-30T04:53:12.284Z [INFO] google [toyobo] "東洋紡 ポリアミド" (ja) → 8건
+2026-11-30T04:53:12.783Z [INFO] google [nanpao] "Nan Pao adhesive" (en) → 6건
+2026-11-30T04:53:13.542Z [INFO] google [nanpao] "南寶樹脂" (tw) → 100건
+2026-11-30T04:53:14.047Z [INFO] google [toagosei] "Toagosei adhesive" (en) → 8건
+2026-11-30T04:53:14.568Z [INFO] google [toagosei] "Aron Melt" (en) → 10건
+2026-11-30T04:53:15.315Z [INFO] google [toagosei] "東亞合成 接着剤" (ja) → 100건
+2026-11-30T04:53:15.816Z [INFO] google [toagosei] "アロンメルト" (ja) → 2건
+2026-11-30T04:53:16.511Z [INFO] google [basf] "BASF adhesive" (en) → 51건
+2026-11-30T04:53:17.087Z [INFO] google [covestro] "Covestro adhesive film" (en) → 8건
+2026-11-30T04:53:17.669Z [INFO] google [dupont] "DuPont adhesive" (en) → 49건
+2026-11-30T04:53:18.162Z [INFO] google [solvay] "Solvay polyamide adhesive" (en) → 0건
+2026-11-30T04:53:18.663Z [INFO] google [kleiberit] "Kleiberit" (en) → 1건
+2026-11-30T04:53:19.170Z [INFO] google [poweradhesives] "Power Adhesives Tecbond" (en) → 6건
+2026-11-30T04:53:19.646Z [INFO] google [spiderbond] "SpiderBond adhesive" (en) → 0건
+2026-11-30T04:53:20.152Z [INFO] google [huitian] "Huitian adhesive" (en) → 0건
+2026-11-30T04:53:20.658Z [INFO] google [huitian] "汇天 胶粘剂" (zh) → 1건
+2026-11-30T04:53:21.174Z [INFO] google [kangda] "Kangda adhesive" (en) → 0건
+2026-11-30T04:53:21.742Z [INFO] google [kangda] "康达新材" (zh) → 13건
+2026-11-30T04:53:22.262Z [INFO] google [infinitybond] "Infinity Bond adhesive" (en) → 2건
+2026-11-30T04:53:23.072Z [INFO] google [goodadhesive] "Zhejiang Good Adhesive" (en) → 6건
+2026-11-30T04:53:23.608Z [INFO] google [tianze] "Tianze hot melt" (en) → 0건
+2026-11-30T04:53:24.141Z [INFO] google [tianze] "天泽 热熔胶" (zh) → 0건
+2026-11-30T04:53:24.641Z [INFO] google [hengning] "Hengning adhesive" (en) → 0건
+2026-11-30T04:53:25.157Z [INFO] google [hengning] "恒宁 热熔胶" (zh) → 0건
+2026-11-30T04:53:25.686Z [INFO] google [schem] "Schem adhesive" (en) → 4건
+2026-11-30T04:53:26.219Z [INFO] google [schem] "台聚 熱熔膠" (tw) → 9건
+2026-11-30T04:53:26.824Z [INFO] google [cattie] "Cattie Adhesives" (en) → 6건
+2026-11-30T04:53:27.356Z [INFO] google [rextac] "Rextac APAO" (en) → 4건
+2026-11-30T04:53:27.864Z [INFO] google [kaisun] "Kaisun adhesive" (en) → 1건
+2026-11-30T04:53:28.340Z [INFO] google [kaisun] "凯盛 热熔胶" (zh) → 0건
+2026-11-30T04:53:28.839Z [INFO] google [renhe] "Renhe adhesive" (en) → 0건
+2026-11-30T04:53:29.341Z [INFO] google [renhe] "仁和 热熔胶" (zh) → 0건
+2026-11-30T04:53:29.854Z [INFO] google [rocky] "Shanghai Rocky Adhesives" (en) → 1건
+2026-11-30T04:53:30.375Z [INFO] google [deepmaterial] "Deepmaterial adhesive" (en) → 4건
+2026-11-30T04:53:30.897Z [INFO] google [wistar] "Wistar hot melt adhesive" (en) → 0건
+2026-11-30T04:53:31.415Z [INFO] google [freebird] "Free Bird hot melt adhesive" (en) → 1건
+2026-11-30T04:53:31.929Z [INFO] google [freebird] "自由鸟 热熔胶" (zh) → 1건
+2026-11-30T04:53:32.423Z [INFO] google [weihexin] "Weihexin adhesive" (en) → 0건
+2026-11-30T04:53:32.949Z [INFO] google [tongde] "Shenzhen Tongde adhesive" (en) → 0건
+2026-11-30T04:53:33.492Z [INFO] google [devote] "Devote adhesive" (en) → 6건
+2026-11-30T04:53:33.986Z [INFO] google [bluerhino] "Bluerhino adhesive" (en) → 0건
+2026-11-30T04:53:34.546Z [INFO] google [megabond] "Megabond adhesive" (en) → 2건
+2026-11-30T04:53:35.148Z [INFO] google [techbond] "Techbond adhesive" (en) → 10건
+2026-11-30T04:53:35.672Z [INFO] google [alster] "Alster Industry adhesive" (en) → 0건
+2026-11-30T04:53:36.159Z [INFO] google [valona] "Valona adhesive Vietnam" (en) → 0건
+2026-11-30T04:53:36.676Z [INFO] google [imelt] "IMELT Kimya" (en) → 0건
+2026-11-30T04:53:37.203Z [INFO] google [paramelt] "Paramelt" (en) → 19건
+2026-11-30T04:53:37.701Z [INFO] google [mcschem] "엠씨에스켐" (ko) → 0건
+2026-11-30T04:53:38.244Z [INFO] google [mcschem] "MCS 핫멜트" (ko) → 1건
+2026-11-30T04:53:38.741Z [INFO] google [mcschem] "MCS Chem hot melt" (en) → 0건
+2026-11-30T04:53:39.260Z [INFO] google [shinkwang] "신광핫멜트" (ko) → 0건
+2026-11-30T04:53:39.752Z [INFO] google [hanyoung] "한영인더스트리 핫멜트" (ko) → 0건
+2026-11-30T04:53:40.266Z [INFO] google [hanyoung] "한영인더스트리 접착제" (ko) → 0건
+2026-11-30T04:53:40.774Z [INFO] google [jcckorea] "JCC코리아" (ko) → 9건
+2026-11-30T04:53:41.317Z [INFO] google [jcckorea] "JCC 핫멜트" (ko) → 3건
+2026-11-30T04:53:41.857Z [INFO] google [atgdirect] "ATG Direct adhesive" (en) → 0건
+2026-11-30T04:53:42.498Z [INFO] google [ems] "EMS-Chemie" (en) → 42건
+2026-11-30T04:53:42.991Z [INFO] google [ems] "EMS Griltex" (en) → 0건
+2026-11-30T04:53:43.505Z [INFO] google [duzon] "더존케미칼" (ko) → 3건
+2026-11-30T04:53:53.288Z [WARN] gdelt 429 — 20초 후 재시도
+2026-11-30T04:54:22.534Z [ERROR] gdelt [batch1] 실패: gdelt 429
+2026-11-30T04:54:37.952Z [WARN] gdelt 429 — 20초 후 재시도
+2026-11-30T04:55:08.491Z [ERROR] gdelt [batch2] 실패: gdelt 429
+2026-11-30T04:55:24.955Z [WARN] gdelt 429 — 20초 후 재시도
+2026-11-30T04:55:55.449Z [ERROR] gdelt [batch3] 실패: fetch failed
+2026-11-30T04:56:11.950Z [WARN] gdelt fetch(fetch failed) — 20초 후 재시도
+2026-11-30T04:56:40.994Z [ERROR] gdelt [batch4] 실패: gdelt 429
+2026-11-30T04:56:56.114Z [WARN] gdelt 429 — 20초 후 재시도
+2026-11-30T04:57:26.363Z [ERROR] gdelt [batch5] 실패: gdelt 429
+2026-11-30T04:57:41.873Z [WARN] gdelt 429 — 20초 후 재시도
+2026-11-30T04:58:13.907Z [INFO] gdelt [batch6] 8개 구문 → 0건
+2026-11-30T04:58:29.962Z [WARN] gdelt 429 — 20초 후 재시도
+2026-11-30T04:59:00.629Z [ERROR] gdelt [batch7] 실패: gdelt 429
+2026-11-30T04:59:16.588Z [ERROR] gdelt [batch8] 실패: gdelt non-json: Parentheses may only be used around OR'd statements.
+
+2026-11-30T04:59:22.728Z [INFO] owned [bostik] 링크 56건 중 신규 0건
+2026-11-30T04:59:24.209Z [INFO] owned [henkel] 링크 133건 중 신규 3건
+2026-11-30T04:59:25.270Z [INFO] owned [hbfuller] 링크 31건 중 신규 0건
+2026-11-30T04:59:27.420Z [INFO] owned [jowat] 링크 4건 중 신규 0건
+2026-11-30T04:59:29.110Z [INFO] owned [arkema] 링크 101건 중 신규 0건
+2026-11-30T04:59:30.309Z [INFO] owned [moresco] 링크 30건 중 신규 0건
+2026-11-30T04:59:31.488Z [INFO] owned [toagosei] 링크 70건 중 신규 2건
+2026-11-30T04:59:33.274Z [INFO] owned [kleiberit] 링크 70건 중 신규 0건
+2026-11-30T04:59:34.531Z [INFO] owned [poweradhesives] 링크 71건 중 신규 1건
+2026-11-30T04:59:35.375Z [INFO] owned [paramelt] 링크 47건 중 신규 0건
+2026-11-30T04:59:35.876Z [INFO] owned 신규 후보 6건
+2026-11-30T04:59:36.287Z [INFO] topic ""hot melt adhesive"" (en) → 59건
+2026-11-30T04:59:36.492Z [INFO] topic ""polyamide adhesive"" (en) → 3건
+2026-11-30T04:59:36.755Z [INFO] topic "핫멜트 접착제" (ko) → 44건
+2026-11-30T04:59:36.993Z [INFO] topic ""China Adhesive"" (en) → 2건
+2026-11-30T04:59:37.266Z [INFO] topic "FEICA adhesive" (en) → 9건
+2026-11-30T04:59:37.665Z [INFO] topic ""dimer acid"" (en) → 10건
+2026-11-30T04:59:37.956Z [INFO] topic "polyamide resin price" (en) → 49건
+2026-11-30T04:59:38.237Z [INFO] topic ""hot melt" (Vietnam OR Indonesia OR Thailand)" (en) → 40건
+2026-11-30T04:59:38.237Z [INFO] 수집 합계 1507건
+2026-11-30T04:59:38.238Z [INFO] 차단(콘텐츠팜): [hbfuller] 종이용 방수 코팅 시장 2035년 전망: 전자상거래 포장 수요가 성장 견인 - 뉴스 및 통계 - IndexBox — IndexBox
+2026-11-30T04:59:38.238Z [INFO] 차단(콘텐츠팜): [sika] 엔지니어링 접착제 시장 2035년 전망: 자동차 경량화·전동화가 성장 견인 - 뉴스 및 통계 - IndexBox — IndexBox
+2026-11-30T04:59:38.238Z [INFO] 차단(콘텐츠팜): [arkema] PEEK 분말 시장 2035년 전망: 의료·항공우주 수요가 성장 견인 - 뉴스 및 통계 - IndexBox — IndexBox
+2026-11-30T04:59:38.238Z [INFO] 차단(콘텐츠팜): [arkema] 소재 트렌드 시장 2035년 전망: 전동화·경량화가 성장 견인 - 뉴스 및 통계 - IndexBox — IndexBox
+2026-11-30T04:59:38.239Z [INFO] 차단(콘텐츠팜): [arkema] 2035년 MS 폴리머 시장 전망: 건설용 실런트 수요가 성장 견인 - IndexBox — IndexBox
+2026-11-30T04:59:38.239Z [INFO] 차단(콘텐츠팜): [arkema] 폴리클로로트리플루오로에틸렌(PCTFE) 수지 시장 2035년 전망: 반도체 수요가 성장 견인 - 뉴스 및 통계 - IndexBox — IndexBox
+2026-11-30T04:59:38.239Z [INFO] 차단(콘텐츠팜): [texyear] Polyurethane Reactive Hot Melt Adhesives Market Report: Trends, Growth, and 8% C — EIN News
+2026-11-30T04:59:38.239Z [INFO] 차단(콘텐츠팜): [nanpao] Organic Solvent Adhesive Market Report Examines Market Dynamics, Segment Insight — EIN News
+2026-11-30T04:59:38.239Z [INFO] 차단(콘텐츠팜): [deepmaterial] Growth of the Aerospace Adhesives Market Fueled by Increasing Industry Demand Th — openPR.com
+2026-11-30T04:59:38.240Z [INFO] 차단(콘텐츠팜): [_trade] Polyamide Engineering Plastics Market Forecast to 2035, Driven by EV Lightweight — IndexBox
+2026-11-30T04:59:38.240Z [INFO] 차단(콘텐츠팜): [_trade] Plastic Gear Market Size, Share | CAGR of 5.3% - Market.us — Market.us
+2026-11-30T04:59:38.240Z [INFO] 차단(콘텐츠팜): [_trade] Co Extruded Films Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox — IndexBox
+2026-11-30T04:59:38.240Z [INFO] 기간·중복 필터 후 29건 (콘텐츠팜 차단 12건)
+2026-11-30T05:00:03.277Z [INFO] 분류 배치 1: 15건 → 응답 15건 (in 2713tok / out 2375tok)
+2026-11-30T05:00:18.642Z [INFO] 분류 배치 2: 14건 → 응답 14건 (in 2733tok / out 1665tok)
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Henkel] Henkel Adhesive Technologies recognizes outstanding supplier partnerships - Henkel — 구체적 사건·수치·제품명이 없는 광고성 보도자료로 판단됨
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Henkel] Henkel’s Formula for 150 Years of Growth…Technologies Evolve, Principles Endure - 포춘코리아 — 시간 경과에 따른 일반적 기고문으로 현재의 접착제 사업 동향 미포함
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Evonik] 독일 에보닉, 임직원 3,200명 대상 추가감원 발표 - 약업신문 — Evonik의 일반 인사 뉴스로 폴리아마이드 핫멜트 접착제 사업 관련성 낮음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Nan Pao] (4766)南寶法說會 2026/11、南寶財報、南寶展望、南寶財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc — 법설회 개최 사실만 언급된 것으로 구체적 뉴스 내용 미포함
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Kangda New Materials] 康达新材：关于部分回购股份注销完成暨股份变动的公告 - 东方财富 — 자사주 회수·소각은 재무 관리 행위일 뿐 사업 뉴스 아님
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Kangda New Materials] 康达新材(002669):部分回购股份注销完成暨股份变动 - 中财网 — 자사주 소각에 따른 지분 변동을 알리는 공시로 접착제 사업 뉴스 아님
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Kangda New Materials] 康达新材(002669):控股股东持股比例被动增加触及1%整数倍 - 中财网 — 지분 변동에 따른 형식적 공시로 접착제 사업 관련성 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) latest stock news and headlines - Yahoo Finance UK — 개별 주식 시세 모음 페이지로 구체적 뉴스 내용 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) interactive stock chart - Yahoo Finance UK — 인터랙티브 차트 제공 페이지로 뉴스 성격이 아님
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) valuation measures and financial statistics - Yahoo Finance UK — 재무 데이터 애그리게이터 자동생성 페이지로 구체적 뉴스 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) options chain - Yahoo Finance UK — 재무 데이터 애그리게이터 자동생성 페이지로 구체적 뉴스 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) analyst ratings, estimates and forecasts - Yahoo Finance UK — 재무 데이터 애그리게이터 자동생성 페이지로 구체적 뉴스 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) balance sheet - Yahoo Finance UK — 재무 데이터 애그리게이터 자동생성 페이지로 구체적 뉴스 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) income statement - Yahoo Finance UK — 재무 데이터 애그리게이터 자동생성 페이지로 구체적 뉴스 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Ems-Chemie Holding AG (EMC1.HA) stock historical prices and data - Yahoo Finance UK — 재무 데이터 애그리게이터 자동생성 페이지로 구체적 뉴스 없음
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] The Aponte family, owners of MSC, top "Bilan" ranking of Switzerland's 300 richest - Le Temps — 해운업 개인자산 관련 뉴스로 화학/접착제 사업 무관
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [EMS-Chemie] Magdalena Martullo-Blocher Net Worth - Celebrity Net Worth — 개인 자산 정보로 화학/접착제 사업 무관
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Henkel] Career is not a straight line Why consciously embracing change can be more valuable than following a perfect career plan Learn more — 경력 계획에 관한 일반 기고로 접착제 사업과 무관
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Henkel] Nov 26, 2026,&nbsp; Düsseldorf / Germany Advancing Circularity&#xa0; Henkel and WWF Germany enter into partnership to advance packaging circularity Henkel, through its Henkel Consumer Brands business unit, and WWF Germany ‏(World Wide Fund for Nature) have entered into a long-term partnership to jointly advance the circular economy for packaging. As part of the partnership, Henkel is supporting WWF’s global Extended Producer Responsibility ‏(EPR) program. Alongside efforts to advance EPR at the global level, the partnership will place particular focus on Mexico and Türkiye, where WWF will further expand its national EPR activities with Henkel’s support. Learn more — Consumer Brands 사업부의 포장 지속가능성 이니셔티브로 접착제 사업과 무관
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Toagosei] 成長を牽引する4つの注力分野 — 구체적 사건 없는 일반 소개 페이지로 접착제 사업 구체 내용 부재
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Toagosei] PURMX Therapeuticsへの出資および核酸医薬品の共同研究開発開始に関するお知らせ — 의약품 사업으로 접착제/화학 사업 무관
+2026-11-30T05:00:18.643Z [INFO] 제외(무관): [Power Adhesives] HB Fuller Range — 제품 카탈로그 페이지로 구체적 뉴스 사건 부재
+2026-11-30T05:00:18.643Z [INFO] 신규 이벤트 7건 (무관 제외 22건)
+2026-11-30T05:00:28.641Z [INFO] 중복(스토리) 마킹: 【南寶樹脂化學工廠FY2026 Q3 法說會】前三季EPS 19.27元創高、年化ROE 21.7%，董座黃映霖：全年營收獲利雙拚新高，Fo — 남보(Nan Pao)의 2026년 3분기 실적(EPS 19.27원 사상 최고), 반도체산업발전부 신설, CCL 소재 진출, 폴더블 OCA 출하 확대 계획은 기존 2026-11-20~21 남보 기사들과 동일한 근본 사건(동일 실적 발표 및 사업 확장 발표)을 다룸
+2026-11-30T05:00:28.641Z [INFO] 중복(스토리) 마킹: 南寶前三季EPS 19.27元！成立半導體產業發展部、佈局CCL材料！折疊螢幕光學膠明年出貨拚倍增| 魏鑫陽 | 財經 - Storm.mg — 남보의 전분기 EPS 19.27원, 반도체 발전부 신설, CCL 소재 진출, 폴더블 광학 접착제 내년 출하 2배 증가 계획은 index 2 및 기존 남보 기사들과 동일한 사건을 다룸
+2026-11-30T05:00:28.641Z [INFO] 스토리 중복 2건 마킹(보존) → 노출 5건
+2026-11-30T05:00:28.656Z [INFO] events.json 누적 277건 저장
+2026-11-30T05:00:28.895Z [INFO] Slack 발송 성공
